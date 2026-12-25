@@ -1,0 +1,14 @@
+{
+  "name": "ezaan-aquil-apps",
+  "version": "1.0.0",
+  "description": "Web apps for local businesses, with working demos.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "start": "python3 -m http.server 4174",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

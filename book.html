@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; form-action 'none'; base-uri 'none'">
+<title>Booking demo by Ezaan Aquil</title>
+<meta name="description" content="Book as a customer and it lands in the shop's diary.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#dcebfa">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="demo book">
+<header class="bar"><a class="brand" href="./">Ezaan Aquil</a><a href="./#contact">Get one like this</a></header>
+<main>
+  <div class="intro"><h1>A barber that never double-books</h1><p>Book as a customer and it lands in the shop's diary.</p></div>
+  <div class="sides">
+    <section class="customer" aria-labelledby="ct"><h2 id="ct">Your customer</h2>
+      <div id="pick"></div>
+      <form id="bookForm"><label for="who">Your name</label><input id="who" required maxlength="40" autocomplete="given-name"><button class="button" id="bookBtn">Book</button></form>
+      <p class="said" id="said" role="status"></p>
+    </section>
+    <section class="owner" aria-labelledby="ot"><h2 id="ot">Your shop</h2>
+      <div class="sum"><strong id="ownerTitle"></strong><span id="ownerSum"></span></div>
+      <ul class="rows" id="diary"></ul>
+    </section>
+  </div>
+</main>
+<footer><p>This is a demo with a made-up shop. What you type stays in this browser. <button type="button" id="resetBtn">Reset the demo</button></p></footer>
+<script type="module" src="book.js"></script>
+</body>
+</html>

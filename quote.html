@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; form-action 'none'; base-uri 'none'">
+<title>Quote demo by Ezaan Aquil</title>
+<meta name="description" content="Customers describe their home and see a price. You set the rates, and the price follows.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#dcebfa">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="demo quote">
+<header class="bar"><a class="brand" href="./">Ezaan Aquil</a><a href="./#contact">Get one like this</a></header>
+<main>
+  <div class="intro"><h1>A price in seconds, not days</h1><p>Customers describe their home and see a price. You set the rates, and the price follows.</p></div>
+  <div class="sides">
+    <section class="customer" aria-labelledby="ct"><h2 id="ct">Your customer</h2>
+      <div id="job"></div>
+      <p class="price-line">Your price <output id="price"></output></p>
+      <form id="askForm"><label for="who">Your name</label><input id="who" required maxlength="40" autocomplete="given-name"><button class="button" id="askBtn">Send my request</button></form>
+      <p class="said" id="said" role="status"></p>
+    </section>
+    <section class="owner" aria-labelledby="ot"><h2 id="ot">Your business</h2>
+      <h3>Your rates per room</h3>
+      <div class="rates" id="rates"></div>
+      <h3>Requests</h3>
+      <ul class="rows" id="asks"></ul>
+    </section>
+  </div>
+</main>
+<footer><p>This is a demo with a made-up shop. What you type stays in this browser. <button type="button" id="resetBtn">Reset the demo</button></p></footer>
+<script type="module" src="quote.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; form-action 'none'; base-uri 'none'">
+<title>Ordering demo by Ezaan Aquil</title>
+<meta name="description" content="Order as a customer, then cook it as the shop. The customer sees each step.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#dcebfa">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="demo order">
+<header class="bar"><a class="brand" href="./">Ezaan Aquil</a><a href="./#contact">Get one like this</a></header>
+<main>
+  <div class="intro"><h1>Pizza orders, straight to the kitchen</h1><p>Order as a customer, then cook it as the shop. The customer sees each step.</p></div>
+  <div class="sides">
+    <section class="customer" aria-labelledby="ct"><h2 id="ct">Your customer</h2>
+      <label class="toggle"><input type="checkbox" id="vegOnly"> Vegetarian only</label>
+      <div id="menu"></div>
+      <form id="orderForm"><label for="who">Your name</label><input id="who" required maxlength="40" autocomplete="given-name"><button class="button" id="orderBtn">Order</button></form>
+      <p class="said" id="said" role="status"></p>
+    </section>
+    <section class="owner" aria-labelledby="ot"><h2 id="ot">Your kitchen</h2>
+      <div class="sum"><strong>Open orders</strong><span id="ownerSum"></span></div>
+      <ul class="tickets" id="tickets"></ul>
+    </section>
+  </div>
+</main>
+<footer><p>This is a demo with a made-up shop. What you type stays in this browser. <button type="button" id="resetBtn">Reset the demo</button></p></footer>
+<script type="module" src="order.js"></script>
+</body>
+</html>
